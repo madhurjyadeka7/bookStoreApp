@@ -1,0 +1,25 @@
+{
+  "name": "elitebookstore",
+  "version": "1.0.0",
+  "description": "mern project",
+  "main": "nodemon index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madhurjyadeka7/ELITEBOOKSTOREAPP.git"
+  },
+  "author": "madhurjya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/madhurjyadeka7/ELITEBOOKSTOREAPP/issues"
+  },
+  "homepage": "https://github.com/madhurjyadeka7/ELITEBOOKSTOREAPP#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5"
+  }
+}
